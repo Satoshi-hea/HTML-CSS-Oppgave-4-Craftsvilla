@@ -820,3 +820,45 @@ a {
     grid-template-columns: 1fr;
   }
 }
+/* =========================================
+   10. Mobile Header & Small Screen Polish
+   ========================================= */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .site-header {
+    padding: 20px 0;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .hero {
+    padding: 20px 0 48px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-media img {
+    height: 280px;
+  }
+}
+

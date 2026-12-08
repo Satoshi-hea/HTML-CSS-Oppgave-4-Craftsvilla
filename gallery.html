@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Creations &amp; Reviews — Craftsvilla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="logo">Craftsvilla</a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html#craft-kits">Craft Kits</a></li>
+            <li><a href="booking.html">Workshops</a></li>
+            <li><a href="gallery.html" class="active">About Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Community Creations Gallery -->
+      <section class="gallery-section">
+        <div class="container">
+          <h1 class="section-title">Community Creations</h1>
+          <p class="section-subtitle">
+            A glimpse into the handmade pieces crafted during our weekend studio workshops.
+          </p>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img
+                src="images/gallery-01.jpg"
+                alt="Handmade colorful sun mosaic crafted in studio"
+              />
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="images/gallery-02.jpg"
+                alt="Vibrant watercolor portrait painted by a workshop guest"
+              />
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="images/gallery-03.jpg"
+                alt="Framed acrylic portrait painting on a studio easel"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guest Reviews -->
+      <section id="reviews" class="reviews-section">
+        <div class="container">
+          <h2 class="section-title">What Our Guests Say</h2>
+          <p class="section-subtitle">
+            Honest impressions from creative afternoons in our studio.
+          </p>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                &#9733;&#9733;&#9733;&#9733;&#9733;
+              </div>
+              <p class="review-text">
+                Such a calming Saturday afternoon with my best friend! Even as complete beginners, the step-by-step guidance made mosaic art effortless and fun.
+              </p>
+              <p class="review-author">Ingrid Solberg &middot; Mosaic Art Workshop</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                &#9733;&#9733;&#9733;&#9733;&#9733;
+              </div>
+              <p class="review-text">
+                Came here with my colleagues for a team evening and everything was prepared down to the smallest brush. My watercolor landscape turned out great!
+              </p>
+              <p class="review-author">Henrik Lindqvist &middot; Watercolor Painting</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                &#9733;&#9733;&#9733;&#9733;&#9733;
+              </div>
+              <p class="review-text">
+                Brought my sister for her birthday and we both left with framed acrylic paintings we are actually proud to hang at home. Highly recommended!
+              </p>
+              <p class="review-author">Maja Kristiansen &middot; Canvas Painting</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Share Your Experience Form -->
+      <section id="feedback-form" class="feedback-section">
+        <div class="container">
+          <div class="feedback-box">
+            <h2 class="feedback-title">Share Your Experience</h2>
+            <p class="feedback-subtitle">
+              Visited one of our workshops? Tell us which craft you tried and who you brought along.
+            </p>
+
+            <form action="gallery.html">
+              <div class="feedback-row-3">
+                <input
+                  type="text"
+                  aria-label="Your Name"
+                  class="form-control"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="text"
+                  aria-label="Who did you come with"
+                  class="form-control"
+                  placeholder="Who did you come with? (e.g. family, friends)"
+                />
+                <input
+                  type="text"
+                  aria-label="Select Workshop"
+                  class="form-control"
+                  placeholder="Select Workshop (Mosaic, Watercolor, Canvas)"
+                />
+              </div>
+
+              <div class="form-group">
+                <textarea
+                  aria-label="Write about your experience in the studio"
+                  class="form-textarea"
+                  placeholder="Write about your experience in the studio..."
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Submit Feedback</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="logo">Craftsvilla</a>
+            <p class="footer-tagline">
+              Mindful DIY craft kits and hands-on workshops designed to slow down your day.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-list">
+              <li><a href="index.html#craft-kits">Craft Kits</a></li>
+              <li><a href="booking.html">Workshops</a></li>
+              <li><a href="gallery.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Support</h3>
+            <ul class="footer-list">
+              <li><a href="booking.html">Shipping &amp; Returns</a></li>
+              <li><a href="gallery.html#reviews">FAQ</a></li>
+              <li><a href="gallery.html#feedback-form">Contact Studio</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Craftsvilla. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
